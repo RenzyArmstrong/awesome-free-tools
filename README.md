@@ -162,6 +162,7 @@ We only list freemium (💎) tools when the free tier is *actually useful on its
 - [qBittorrent](https://www.qbittorrent.org) — Ad-free, open-source BitTorrent client. 🔓
 - [Ventoy](https://www.ventoy.net) — Drop ISOs onto a USB and boot any of them. 🔓
 - [Rufus](https://rufus.ie) — Create bootable USB drives quickly. 🔓
+- [Device Tool Shed](https://devicetoolshed.com/) — Free browser tests for keyboards, webcams, microphones, monitors and gamepads. 🆓 🌐
 
 ## 💻 Developer Tools
 
