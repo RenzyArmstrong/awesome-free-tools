@@ -208,6 +208,7 @@ We only list freemium (💎) tools when the free tier is *actually useful on its
 - [Cal.com](https://cal.com) — Open-source scheduling (a Calendly alternative). 🔓
 - [Jitsi Meet](https://meet.jit.si) — Instant video meetings, no account required. 🔓 🌐
 - [Stretchly](https://hovancik.net/stretchly) — Gentle break reminders to protect your eyes and wrists. 🔓
+- [Text Tool Shed](https://texttoolshed.com/) — Count words, compare drafts, check readability, and clean pasted text in the browser. 🆓 🌐
 - [Pomofocus](https://pomofocus.io) — Clean Pomodoro timer that runs in your browser. 🆓 🌐
 - [Toggl Track](https://toggl.com) — Frictionless time tracking with a free tier. 💎
 
