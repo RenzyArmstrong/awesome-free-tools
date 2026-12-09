@@ -210,6 +210,7 @@ We only list freemium (💎) tools when the free tier is *actually useful on its
 - [Stretchly](https://hovancik.net/stretchly) — Gentle break reminders to protect your eyes and wrists. 🔓
 - [Pomofocus](https://pomofocus.io) — Clean Pomodoro timer that runs in your browser. 🆓 🌐
 - [Toggl Track](https://toggl.com) — Frictionless time tracking with a free tier. 💎
+- [Seller Tool Shed](https://sellertoolshed.com/) — Use free browser tools for marketplace fees, pricing, stock tracking and retail barcodes. 🆓 🌐
 
 ---
 
