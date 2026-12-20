@@ -45,6 +45,7 @@ We only list freemium (💎) tools when the free tier is *actually useful on its
 ## 📝 Notes & Knowledge
 
 - [Obsidian](https://obsidian.md) — Local-first markdown notes with backlinks and a knowledge graph. 🆓
+- [ReMynd](https://remyndai.com) — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [Logseq](https://logseq.com) — Privacy-first outliner for networked, block-based notes. 🔓
 - [Joplin](https://joplinapp.org) — End-to-end encrypted notes and to-dos with sync. 🔓
 - [AppFlowy](https://appflowy.io) — Open-source Notion alternative you can self-host. 🔓
