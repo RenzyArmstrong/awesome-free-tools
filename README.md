@@ -114,6 +114,7 @@ We only list freemium (💎) tools when the free tier is *actually useful on its
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) — Command-line downloader for video and audio from many sites. 🔓
 - [VLC](https://www.videolan.org) — Plays virtually any audio or video file you throw at it. 🔓
 - [mpv](https://mpv.io) — Minimal, powerful and scriptable media player. 🔓
+- [NoSub](https://nosubapp.com/) — Free, no-signup browser player for watching available Twitch and Kick VODs and clips (including available subscriber-only VODs) on desktop and mobile with synced replay chat. 🆓
 
 ## 📄 Office & Documents
 
