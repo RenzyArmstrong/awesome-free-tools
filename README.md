@@ -190,6 +190,7 @@ We only list freemium (💎) tools when the free tier is *actually useful on its
 - [ChatGPT](https://chat.openai.com) — Conversational AI assistant; free tier available. 💎
 - [Google Gemini](https://gemini.google.com) — Google's AI assistant with a free tier. 💎
 - [Perplexity](https://www.perplexity.ai) — AI answer engine with cited sources. 💎
+- [Shuka Planet](https://shukaplanet.com/en/) — Compare AI subscription prices across sellers, with a free public JSON price API. Self-submitted by the operator, who also sells subscriptions (own Plus ¥118/mo, labeled). 🆓
 
 ## 📚 Learning
 
