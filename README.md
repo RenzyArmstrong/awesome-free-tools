@@ -190,6 +190,7 @@ We only list freemium (💎) tools when the free tier is *actually useful on its
 - [ChatGPT](https://chat.openai.com) — Conversational AI assistant; free tier available. 💎
 - [Google Gemini](https://gemini.google.com) — Google's AI assistant with a free tier. 💎
 - [Perplexity](https://www.perplexity.ai) — AI answer engine with cited sources. 💎
+- [Sofia](https://www.sofia-post.com/en) — Draft and schedule social posts from photos with a free monthly allowance. 💎 🌐
 
 ## 📚 Learning
 
